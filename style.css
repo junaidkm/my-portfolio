@@ -800,20 +800,24 @@ nav.scrolled {
 }
 
 /* Responsive Design */
+
+/* Large Tablets & Smaller Desktops */
 @media (max-width: 992px) {
     .contact-wrapper {
         grid-template-columns: 1fr;
     }
-    
     .name {
         font-size: 4.5rem;
     }
-    
     .section {
         padding: 80px 0;
     }
+    .projects-grid {
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    }
 }
 
+/* Tablets & Mobile Landscape */
 @media (max-width: 768px) {
     .menu-icon {
         display: block;
@@ -848,9 +852,79 @@ nav.scrolled {
     .hero-buttons {
         flex-direction: column;
         padding: 0 2rem;
+        gap: 1rem;
     }
     
     .submit-btn {
         width: 100%;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .timeline {
+        padding-left: 20px;
+    }
+
+    .timeline::before {
+        left: 10px;
+    }
+
+    .timeline-dot {
+        left: -32px;
+        width: 16px;
+        height: 16px;
+        top: 26px;
+    }
+}
+
+/* Mobile Phones Portrait */
+@media (max-width: 480px) {
+    .container {
+        padding: 0 1.5rem;
+    }
+
+    .name {
+        font-size: 2.8rem;
+    }
+
+    .role {
+        font-size: 1.2rem;
+    }
+
+    .section {
+        padding: 60px 0;
+    }
+
+    .section-title {
+        font-size: 2rem;
+        margin-bottom: 2.5rem;
+    }
+
+    .glass-card {
+        padding: 1.5rem;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+        gap: 1rem;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-item {
+        font-size: 0.95rem;
+        word-break: break-word;
+    }
+
+    .contact-item i {
+        min-width: 35px;
+        width: 35px;
+        height: 35px;
+        font-size: 1rem;
     }
 }
